@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lista de Presentes — Ana Carolliny & Denilson</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="floral-left">
+      <svg viewBox="0 0 120 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M60 190 Q40 150 50 110 Q55 80 40 50 Q30 30 45 10" stroke="#1a1a1a" stroke-width="1.2" fill="none"/>
+        <path d="M50 110 Q30 100 20 80 Q15 65 25 50" stroke="#1a1a1a" stroke-width="1" fill="none"/>
+        <path d="M25 50 Q15 40 20 25 Q30 20 35 30" stroke="#1a1a1a" stroke-width="0.9" fill="none"/>
+        <ellipse cx="23" cy="22" rx="8" ry="12" stroke="#1a1a1a" stroke-width="0.9" fill="none" transform="rotate(-20,23,22)"/>
+        <path d="M55 80 Q35 70 30 50 Q28 38 38 32" stroke="#1a1a1a" stroke-width="1" fill="none"/>
+        <ellipse cx="36" cy="29" rx="9" ry="13" stroke="#1a1a1a" stroke-width="0.9" fill="none" transform="rotate(-35,36,29)"/>
+        <path d="M50 110 Q70 95 75 70 Q78 55 65 45" stroke="#1a1a1a" stroke-width="1" fill="none"/>
+        <ellipse cx="67" cy="42" rx="8" ry="12" stroke="#1a1a1a" stroke-width="0.9" fill="none" transform="rotate(15,67,42)"/>
+        <path d="M55 140 Q35 130 28 110 Q24 95 32 85" stroke="#1a1a1a" stroke-width="1" fill="none"/>
+        <ellipse cx="30" cy="82" rx="7" ry="11" stroke="#1a1a1a" stroke-width="0.9" fill="none" transform="rotate(-25,30,82)"/>
+      </svg>
+    </div>
+
+    <div class="header-content">
+      <p class="header-subtitle">Lista de Presentes</p>
+      <h1 class="header-names">Ana Carolliny <span class="ampersand">&</span> Denilson</h1>
+      <p class="header-date">13 de Junho de 2026</p>
+      <div class="header-divider"><span></span><span class="diamond">◆</span><span></span></div>
+      <p class="header-message">Ana queria uma mensagem fofa, mas quem fez foi eu ehehe.<br/>ps: ela me paga com dois biscoitos salpete.</p>
+    </div>
+
+    <div class="floral-right">
+      <svg viewBox="0 0 120 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M60 190 Q80 150 70 110 Q65 80 80 50 Q90 30 75 10" stroke="#1a1a1a" stroke-width="1.2" fill="none"/>
+        <path d="M70 110 Q90 100 100 80 Q105 65 95 50" stroke="#1a1a1a" stroke-width="1" fill="none"/>
+        <path d="M95 50 Q105 40 100 25 Q90 20 85 30" stroke="#1a1a1a" stroke-width="0.9" fill="none"/>
+        <ellipse cx="97" cy="22" rx="8" ry="12" stroke="#1a1a1a" stroke-width="0.9" fill="none" transform="rotate(20,97,22)"/>
+        <path d="M65 80 Q85 70 90 50 Q92 38 82 32" stroke="#1a1a1a" stroke-width="1" fill="none"/>
+        <ellipse cx="84" cy="29" rx="9" ry="13" stroke="#1a1a1a" stroke-width="0.9" fill="none" transform="rotate(35,84,29)"/>
+        <path d="M70 110 Q50 95 45 70 Q42 55 55 45" stroke="#1a1a1a" stroke-width="1" fill="none"/>
+        <ellipse cx="53" cy="42" rx="8" ry="12" stroke="#1a1a1a" stroke-width="0.9" fill="none" transform="rotate(-15,53,42)"/>
+        <path d="M65 140 Q85 130 92 110 Q96 95 88 85" stroke="#1a1a1a" stroke-width="1" fill="none"/>
+        <ellipse cx="90" cy="82" rx="7" ry="11" stroke="#1a1a1a" stroke-width="0.9" fill="none" transform="rotate(25,90,82)"/>
+      </svg>
+    </div>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main id="app">
+    <!-- gifts grid rendered by JS -->
+  </main>
+
+  <!-- ===== PIX MODAL ===== -->
+  <div id="pix-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-box">
+      <button class="modal-close" id="modal-close-btn" aria-label="Fechar">✕</button>
+      <div class="modal-floral" aria-hidden="true">✿</div>
+      <p class="modal-label">Você está presenteando</p>
+      <h2 class="modal-gift-name" id="modal-gift-name"></h2>
+      <p class="modal-price" id="modal-price"></p>
+
+      <div class="pix-section">
+        <div class="pix-logo" aria-hidden="true">
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" width="48" height="48">
+            <path d="M24 50 L50 24 L76 50 L50 76 Z" fill="none" stroke="#32bcad" stroke-width="6"/>
+            <path d="M35 50 L50 35 L65 50 L50 65 Z" fill="#32bcad"/>
+          </svg>
+          <span>PIX</span>
+        </div>
+        <p class="pix-instruction">Copie a chave abaixo e realize o pagamento:</p>
+        <div class="pix-key-box">
+          <span id="pix-key-display" class="pix-key-text"></span>
+          <button class="copy-btn" id="copy-pix-btn" aria-label="Copiar chave PIX">Copiar</button>
+        </div>
+        <p class="pix-copied-msg" id="pix-copied-msg" aria-live="polite"></p>
+        <p class="pix-name-tip">Destinatário: <strong id="pix-recipient"></strong></p>
+      </div>
+
+      <p class="modal-thanks">Muito obrigado pelo carinho! 🤍</p>
+    </div>
+  </div>
+
+  <!-- ===== EDIT MODAL ===== -->
+  <div id="edit-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="edit-modal-title" hidden>
+    <div class="modal-box edit-modal-box">
+      <button class="modal-close" id="edit-modal-close" aria-label="Fechar">✕</button>
+      <h2 class="edit-modal-title" id="edit-modal-title">✏️ Editar Presentes & Configurações</h2>
+
+      <div class="edit-tabs">
+        <button class="edit-tab active" data-tab="gifts-tab">Presentes</button>
+        <button class="edit-tab" data-tab="pix-tab">Chave PIX</button>
+        <button class="edit-tab" data-tab="add-tab">Adicionar Presente</button>
+      </div>
+
+      <div id="gifts-tab" class="tab-content active">
+        <p class="edit-hint">Clique em um presente para editar nome, valor ou imagem.</p>
+        <div id="edit-gifts-list" class="edit-gifts-list"></div>
+      </div>
+
+      <div id="pix-tab" class="tab-content">
+        <label class="edit-field-label">Chave PIX</label>
+        <input type="text" id="edit-pix-key" class="edit-input" placeholder="CPF, e-mail, telefone ou chave aleatória" />
+        <label class="edit-field-label">Nome do Destinatário</label>
+        <input type="text" id="edit-pix-recipient" class="edit-input" placeholder="Nome completo" />
+        <button class="save-pix-btn" id="save-pix-btn">Salvar Chave PIX</button>
+        <p class="save-feedback" id="pix-save-feedback"></p>
+      </div>
+
+      <div id="add-tab" class="tab-content">
+        <label class="edit-field-label">Nome do Presente</label>
+        <input type="text" id="new-gift-name" class="edit-input" placeholder="Ex: Jantar Romântico" />
+        <label class="edit-field-label">Valor (R$)</label>
+        <input type="number" id="new-gift-price" class="edit-input" placeholder="Ex: 250" min="0" />
+        <label class="edit-field-label">URL da Imagem</label>
+        <input type="text" id="new-gift-image" class="edit-input" placeholder="https://..." />
+        <div class="new-gift-preview-wrap">
+          <img id="new-gift-preview" src="" alt="Pré-visualização" class="new-gift-preview" />
+        </div>
+        <button class="save-pix-btn" id="add-gift-btn">Adicionar Presente</button>
+        <p class="save-feedback" id="add-gift-feedback"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== EDIT SINGLE GIFT MODAL ===== -->
+  <div id="single-edit-modal" class="modal-overlay" role="dialog" aria-modal="true" hidden>
+    <div class="modal-box">
+      <button class="modal-close" id="single-edit-close" aria-label="Fechar">✕</button>
+      <h2 class="edit-modal-title">Editar Presente</h2>
+      <input type="hidden" id="single-edit-index" />
+      <label class="edit-field-label">Nome</label>
+      <input type="text" id="single-edit-name" class="edit-input" />
+      <label class="edit-field-label">Valor (R$)</label>
+      <input type="number" id="single-edit-price" class="edit-input" min="0" />
+      <label class="edit-field-label">URL da Imagem</label>
+      <input type="text" id="single-edit-image" class="edit-input" />
+      <div class="new-gift-preview-wrap">
+        <img id="single-edit-preview" src="" alt="Pré-visualização" class="new-gift-preview" />
+      </div>
+      <div class="single-edit-actions">
+        <button class="save-pix-btn" id="single-edit-save">Salvar</button>
+        <button class="delete-gift-btn" id="single-edit-delete">Excluir Presente</button>
+      </div>
+      <p class="save-feedback" id="single-edit-feedback"></p>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-divider"><span></span><span class="diamond">◆</span><span></span></div>
+    <p class="footer-names">Ana Carolliny <span class="ampersand">&</span> Denilson</p>
+    <p class="footer-date">13 · 06 · 2026</p>
+    <button class="edit-fab" id="open-edit-btn" aria-label="Editar lista de presentes" title="Editar presentes">
+      ✏️ Editar
+    </button>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
