@@ -25,62 +25,62 @@ const DEFAULT_GIFTS = [
   {
     name: 'Lua de Mel =) ',
     price: 45,
-    image: 'https://i.ytimg.com/vi/z7-ZYXpJ_EU/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AG-B4AC0AWKAgwIABABGEcgVihlMA8=&rs=AOn4CLBdO98FWbeHerxj2NU8ChIGziibCA?w=600&q=80',
+    image: 'https://i.ytimg.com/vi/z7-ZYXpJ_EU/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AG-B4AC0AWKAgwIABABGEcgVihlMA8=&rs=AOn4CLBdO98FWbeHerxj2NU8ChIGziibCA',
   },
   {
     name: 'Jantar Romântico',
     price: 30,
-    image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5CDSBOApIPBtQ979naTMxnZXvA8g12quYoQ&s?w=600&q=80',
+    image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5CDSBOApIPBtQ979naTMxnZXvA8g12quYoQ&s',
   },
   {
     name: 'Passeio de nave',
     price: 280,
-    image: 'https://cdn.ahnegao.com.br/wp-content/uploads/2011/07/russia.jpg?w=600&q=80',
+    image: 'https://cdn.ahnegao.com.br/wp-content/uploads/2011/07/russia.jpg',
   },
   {
     name: 'Psicologo pra noiva não me matar',
     price: 35,
-    image: 'https://gatices.blogfolha.uol.com.br/files/2019/11/smudge1.jpg?w=600&q=80',
+    image: 'https://gatices.blogfolha.uol.com.br/files/2019/11/smudge1.jpg',
   },
   {
     name: 'Café da manhã (leve)',
     price: 25,
-    image: 'https://i.ytimg.com/vi/UGZkNaxYwms/maxresdefault.jpg?w=600&q=80',
+    image: 'https://i.ytimg.com/vi/UGZkNaxYwms/maxresdefault.jpg',
   },
   {
     name: 'Trocado pro noivo',
-    price: 0,10,
-    image: 'https://pbs.twimg.com/media/FeesiaFWIAAGfVO.png?w=600&q=80',
+    price: 0.10,
+    image: 'https://pbs.twimg.com/media/FeesiaFWIAAGfVO.png',
   },
   {
     name: 'Tour historico saudável',
     price: 220,
-    image: 'https://images.adsttc.com/media/images/5ae7/1b19/f197/ccfe/da00/0439/newsletter/2329332355_d547d28e14_b.jpg?1525095187?w=600&q=80',
+    image: 'https://images.adsttc.com/media/images/5ae7/1b19/f197/ccfe/da00/0439/newsletter/2329332355_d547d28e14_b.jpg?1525095187',
   },
   {
     name: 'Piscanha',
     price: 150,
-    image: 'https://jornal.camposoberano.com.br/wp-content/uploads/2023/03/abobora-picanha-e-o-agro-brasileiro-tudo-que-voce-precisa-saber.jpg?w=600&q=80',
+    image: 'https://jornal.camposoberano.com.br/wp-content/uploads/2023/03/abobora-picanha-e-o-agro-brasileiro-tudo-que-voce-precisa-saber.jpg',
   },
   {
     name: 'Decoração do Lar',
     price: 275,
-    image: 'https://i.ytimg.com/vi/wUwVmCgahVk/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDcxkGX6BV8fisy6M3_WG-3H4GqjA?w=600&q=80',
+    image: 'https://i.ytimg.com/vi/wUwVmCgahVk/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDcxkGX6BV8fisy6M3_WG-3H4GqjA',
   },
   {
     name: 'Farmacia pra noiva',
     price: 120,
-    image: 'https://static.congressoemfoco.com.br/2020/05/20200423143117596347e.jpg?w=600&q=80',
+    image: 'https://static.congressoemfoco.com.br/2020/05/20200423143117596347e.jpg',
   },
   {
     name: '  "Vinho" caro',
     price: 300,
-    image: 'https://imagem.natelinha.uol.com.br/original/zeca-pagodinho-quase-abandonou-a-carreira_9212.jpeg?w=600&q=80',
+    image: 'https://imagem.natelinha.uol.com.br/original/zeca-pagodinho-quase-abandonou-a-carreira_9212.jpeg',
   },
   {
     name: 'Contribuição Livre',
     price: 100,
-    image: 'https://pbs.twimg.com/media/En2NlsaXcAoIKPg.jpg?w=600&q=80',
+    image: 'https://pbs.twimg.com/media/En2NlsaXcAoIKPg.jpg',
   },
 ];
 
